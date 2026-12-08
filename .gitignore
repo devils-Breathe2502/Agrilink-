@@ -1,0 +1,12 @@
+.env
+**/.env
+node_modules/
+**/node_modules/
+.wwebjs_auth/
+**/.wwebjs_auth/
+.wwebjs_cache/
+**/.wwebjs_cache/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.pyc
